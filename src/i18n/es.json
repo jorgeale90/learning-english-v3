@@ -1,0 +1,382 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "glossary": "Glosario",
+    "exercises": "Ejercicios",
+    "about": "Nosotros",
+    "login": "Ingresar",
+    "signup": "Registrarse"
+  },
+  "hero": {
+    "title": "Aprendiendo Inglés",
+    "subtitle": "Comunicación Cultural",
+    "description": "Descubre elementos coloquiales y culturales que pueden llevar a errores de comunicación y traducción",
+    "cta": "Comenzar a Aprender",
+    "watch": "Ver cómo funciona"
+  },
+  "features": {
+    "title": "Entendiendo el Contexto Cultural",
+    "description": "Domina la comunicación en inglés entendiendo los matices situacionales y culturales",
+    "card1": {
+      "title": "Glosario Cultural",
+      "description": "Explora términos y expresiones arraigadas en la cultura que a menudo causan malentendidos"
+    },
+    "card2": {
+      "title": "Ejercicios Interactivos",
+      "description": "Practica con escenarios del mundo real y mejora tus habilidades de comunicación cultural"
+    },
+    "card3": {
+      "title": "Aprendizaje Contextual",
+      "description": "Aprende cuándo y cómo usar expresiones coloquiales en diferentes situaciones sociales"
+    }
+  },
+  "glossary": {
+    "title": "Glosario de Comunicación Cultural",
+    "subtitle": "Elementos Coloquiales y Culturales Comunes",
+    "description": "Una colección completa de elementos situacionales, coloquiales y culturales que pueden causar malentendidos",
+    "searchPlaceholder": "Buscar términos...",
+    "category": "Categoría",
+    "all": "Todos",
+    "idioms": "Modismos",
+    "slang": "Jerga",
+    "customs": "Costumbres",
+    "gestures": "Gestos",
+    "categories": {
+      "idioms": "Modismos y Expresiones",
+      "slang": "Jerga y Coloquial",
+      "customs": "Costumbres Culturales",
+      "gestures": "Gestos y Lenguaje Corporal",
+      "humor": "Humor y Sarcasmo",
+      "formality": "Niveles de Formalidad"
+    },
+    "terms": {
+      "breakTheIce": {
+        "term": "Break the ice (Romper el hielo)",
+        "category": "idioms",
+        "meaning": "Iniciar una conversación en una situación incómoda o tensa",
+        "example": "Contó un chiste para romper el hielo en la reunión",
+        "culturalContext": "Común en la cultura empresarial angloparlante, puede no traducirse directamente",
+        "commonMistake": "La traducción literal genera confusión en otros idiomas"
+      },
+      "pieceOfCake": {
+        "term": "Piece of cake (Pan comido)",
+        "category": "idioms",
+        "meaning": "Algo muy fácil de hacer",
+        "example": "El examen fue pan comido",
+        "culturalContext": "Los modismos relacionados con comida son comunes en inglés pero pueden no existir en otras culturas",
+        "commonMistake": "Los estudiantes a menudo buscan referencias literales al pastel"
+      },
+      "cool": {
+        "term": "Cool (Genial/Está bien)",
+        "category": "slang",
+        "meaning": "Bueno, aceptable, de moda, o expresando acuerdo",
+        "example": "¡Esa es una idea genial! / ¿Estás bien con eso?",
+        "culturalContext": "Jerga muy versátil usada en todas las generaciones con diferentes intensidades",
+        "commonMistake": "Solo traducir como 'frío' o 'fresco'"
+      },
+      "thumbsUp": {
+        "term": "Thumbs up (Pulgar arriba)",
+        "category": "gestures",
+        "meaning": "Gesto que indica aprobación o acuerdo",
+        "example": "Me dio un pulgar arriba cuando terminé",
+        "culturalContext": "Positivo en la mayoría de culturas occidentales, pero ofensivo en algunos países de Medio Oriente",
+        "commonMistake": "Asumir significado positivo universal"
+      },
+      "smallTalk": {
+        "term": "Small talk (Charla trivial)",
+        "category": "customs",
+        "meaning": "Conversación ligera sobre temas sin importancia",
+        "example": "Hicimos charla trivial sobre el clima",
+        "culturalContext": "Esperado en la cultura americana, pero puede parecer superficial en otras culturas",
+        "commonMistake": "No reconocer su importancia social en culturas angloparlantes"
+      },
+      "sarcasm": {
+        "term": "Sarcasm (Sarcasmo)",
+        "category": "humor",
+        "meaning": "Decir lo contrario de lo que piensas para burlarte o expresar desprecio",
+        "example": "Oh genial, otra reunión (dicho sarcásticamente)",
+        "culturalContext": "Común en el humor británico, a menudo malinterpretado por hablantes no nativos",
+        "commonMistake": "Tomar declaraciones sarcásticas literalmente"
+      },
+      "ASAP": {
+        "term": "ASAP (Lo antes posible)",
+        "category": "formality",
+        "meaning": "As Soon As Possible - indicador de urgencia",
+        "example": "Por favor envíame ese informe lo antes posible",
+        "culturalContext": "Común en inglés de negocios, el nivel de formalidad varía según el contexto",
+        "commonMistake": "Usar en contextos formales donde 'a su conveniencia' es más apropiado"
+      },
+      "ghosting": {
+        "term": "Ghosting (Desaparecer)",
+        "category": "slang",
+        "meaning": "Cortar repentinamente toda comunicación con alguien",
+        "example": "Ha estado desaparecido desde la semana pasada",
+        "culturalContext": "Término moderno de citas/redes sociales, refleja cultura de comunicación digital",
+        "commonMistake": "No entender el contexto cultural de la comunicación moderna"
+      },
+      "bitTheBullet": {
+        "term": "Bite the bullet (Morder la bala)",
+        "category": "idioms",
+        "meaning": "Obligarse a hacer algo desagradable o difícil",
+        "example": "Finalmente mordí la bala y fui al dentista",
+        "culturalContext": "Se originó de la cirugía en el campo de batalla antes de la anestesia, ahora se usa para cualquier decisión difícil",
+        "commonMistake": "La traducción literal no transmite el aspecto de coraje/determinación"
+      },
+      "spillTheBeans": {
+        "term": "Spill the beans (Soltar la sopa)",
+        "category": "idioms",
+        "meaning": "Revelar un secreto o divulgar información",
+        "example": "Ella soltó la sopa sobre la fiesta sorpresa",
+        "culturalContext": "Referencia al sistema de votación de la antigua Grecia, ahora común en conversación casual",
+        "commonMistake": "Buscar frijoles reales en el contexto"
+      },
+      "hitTheBooks": {
+        "term": "Hit the books (Darle duro a los libros)",
+        "category": "idioms",
+        "meaning": "Estudiar intensamente",
+        "example": "Necesito darle duro a los libros antes del examen de mañana",
+        "culturalContext": "Común entre estudiantes, implica estudio intensivo",
+        "commonMistake": "Traducir literalmente como golpear físicamente"
+      },
+      "underTheWeather": {
+        "term": "Under the weather (Indispuesto)",
+        "category": "idioms",
+        "meaning": "Sentirse enfermo o mal",
+        "example": "Me siento un poco indispuesto hoy",
+        "culturalContext": "Origen náutico, forma educada de decir que estás enfermo",
+        "commonMistake": "Confusión sobre condiciones climáticas vs. salud"
+      },
+      "ballpark": {
+        "term": "Ballpark (Cifra aproximada)",
+        "category": "idioms",
+        "meaning": "Un número o estimación aproximada",
+        "example": "¿Puedes darme una cifra aproximada del costo del proyecto?",
+        "culturalContext": "Terminología del béisbol usada en contextos empresariales",
+        "commonMistake": "No entender que significa 'aproximado' no 'exacto'"
+      },
+      "salty": {
+        "term": "Salty (Amargado)",
+        "category": "slang",
+        "meaning": "Molesto, amargado o enojado por algo",
+        "example": "Todavía está amargado por perder el juego",
+        "culturalContext": "Jerga moderna, especialmente popular en cultura de videojuegos y jóvenes",
+        "commonMistake": "Solo conocer el significado relacionado con el sabor"
+      },
+      "lit": {
+        "term": "Lit (Increíble/De locos)",
+        "category": "slang",
+        "meaning": "Emocionante, excelente o asombroso",
+        "example": "¡Esa fiesta estuvo increíble!",
+        "culturalContext": "Jerga juvenil que evolucionó de 'borracho' a 'emocionante'",
+        "commonMistake": "Confundir con 'encendido' o pasado de 'encender'"
+      },
+      "shade": {
+        "term": "Throw shade (Tirar indirectas)",
+        "category": "slang",
+        "meaning": "Insultar sutilmente o mostrar falta de respeto",
+        "example": "Estuvo tirando indirectas a su compañero todo el día",
+        "culturalContext": "De la cultura drag, ahora mainstream en redes sociales",
+        "commonMistake": "Tomar la 'sombra' literalmente como bloquear la luz del sol"
+      },
+      "flex": {
+        "term": "Flex (Presumir)",
+        "category": "slang",
+        "meaning": "Alardear o presumir de algo",
+        "example": "Está presumiendo su auto nuevo en Instagram",
+        "culturalContext": "Origen en cultura hip-hop, mostrar riqueza o éxito",
+        "commonMistake": "Solo conocer el significado de músculo/flexibilidad"
+      },
+      "basic": {
+        "term": "Basic (Básico/Sin originalidad)",
+        "category": "slang",
+        "meaning": "Alguien que es mainstream, sin originalidad o aburrido",
+        "example": "Su pedido de café con especias de calabaza es tan básico",
+        "culturalContext": "A menudo usado para describir comportamiento de consumo predecible",
+        "commonMistake": "Usar solo en el sentido fundamental/simple"
+      },
+      "punctuality": {
+        "term": "Punctuality expectations (Expectativas de puntualidad)",
+        "category": "customs",
+        "meaning": "Diferencias culturales en la percepción del tiempo y tardanza",
+        "example": "En Alemania, llegar 5 minutos tarde se considera grosero, pero en España es normal",
+        "culturalContext": "Varía mucho por cultura - 'a tiempo' puede significar cosas diferentes",
+        "commonMistake": "Aplicar las normas de tiempo de tu cultura a todas las situaciones"
+      },
+      "personalSpace": {
+        "term": "Personal space (Espacio personal)",
+        "category": "customs",
+        "meaning": "Distancia física mantenida en interacciones sociales",
+        "example": "Los americanos típicamente mantienen 60-90 cm de espacio personal en conversaciones",
+        "culturalContext": "La distancia varía por cultura - más cerca en países latinos, más lejos en nórdicos",
+        "commonMistake": "No ajustarse a las normas locales, haciendo sentir incómodos a otros"
+      },
+      "eyeContact": {
+        "term": "Eye contact norms (Normas de contacto visual)",
+        "category": "customs",
+        "meaning": "Reglas culturales sobre mirar a la gente a los ojos",
+        "example": "El contacto visual directo muestra confianza en EE.UU. pero puede ser irrespetuoso en Japón",
+        "culturalContext": "Muy cultural - interpretación de respeto vs. desafío",
+        "commonMistake": "Asumir que una regla aplica en todos lados"
+      },
+      "tipping": {
+        "term": "Tipping culture (Cultura de propinas)",
+        "category": "customs",
+        "meaning": "Expectativa de dar propina por servicios",
+        "example": "En EE.UU., se espera una propina del 15-20% en restaurantes",
+        "culturalContext": "Obligatorio en cultura estadounidense, ofensivo en algunos países asiáticos",
+        "commonMistake": "No dar propina en EE.UU. o dar propina donde no es costumbre"
+      },
+      "giftGiving": {
+        "term": "Gift giving etiquette (Etiqueta de dar regalos)",
+        "category": "customs",
+        "meaning": "Normas culturales sobre presentar y recibir regalos",
+        "example": "En China, los regalos a menudo se rechazan dos veces antes de ser aceptados",
+        "culturalContext": "Las reglas sobre colores, números y momento varían dramáticamente",
+        "commonMistake": "No conocer regalos tabú (relojes en China, cuchillos en muchas culturas)"
+      },
+      "okGesture": {
+        "term": "OK gesture (Gesto de OK)",
+        "category": "gestures",
+        "meaning": "Círculo hecho con pulgar e índice",
+        "example": "El signo de OK significa aprobación en EE.UU.",
+        "culturalContext": "Positivo en EE.UU./Reino Unido, pero altamente ofensivo en Brasil y Turquía",
+        "commonMistake": "Usar universalmente sin conciencia cultural"
+      },
+      "beckoning": {
+        "term": "Beckoning gesture (Gesto de llamar)",
+        "category": "gestures",
+        "meaning": "Movimiento de mano para llamar a alguien más cerca",
+        "example": "Rizo de dedo con palma arriba en EE.UU., palma abajo en Asia",
+        "culturalContext": "Llamar con palma arriba es ofensivo en Filipinas y Japón",
+        "commonMistake": "No conocer la versión educada en diferentes culturas"
+      },
+      "headShake": {
+        "term": "Head shake (Sacudir la cabeza)",
+        "category": "gestures",
+        "meaning": "Mover la cabeza para indicar sí o no",
+        "example": "Sacudir la cabeza significa 'no' en la mayoría de culturas",
+        "culturalContext": "En Bulgaria y partes de India, sacudir la cabeza puede significar 'sí'",
+        "commonMistake": "Asumir que los movimientos de cabeza son universales"
+      },
+      "fingerPointing": {
+        "term": "Pointing with finger (Señalar con el dedo)",
+        "category": "gestures",
+        "meaning": "Usar el dedo índice para indicar dirección",
+        "example": "Señalar con el dedo índice es común en culturas occidentales",
+        "culturalContext": "Grosero en muchas culturas asiáticas; usar toda la mano en su lugar",
+        "commonMistake": "Señalar a personas en contextos asiáticos"
+      },
+      "crossedFingers": {
+        "term": "Crossed fingers (Dedos cruzados)",
+        "category": "gestures",
+        "meaning": "Desear buena suerte o mentir",
+        "example": "¡Tengo los dedos cruzados por ti!",
+        "culturalContext": "Símbolo de buena suerte en cultura inglesa, puede significar mentira cuando está oculto",
+        "commonMistake": "No conocer los significados duales (esperanza vs. engaño)"
+      },
+      "deadpan": {
+        "term": "Deadpan delivery (Cara seria)",
+        "category": "humor",
+        "meaning": "Contar chistes con cara seria e inexpresiva",
+        "example": "Su humor de cara seria hace difícil saber cuándo está bromeando",
+        "culturalContext": "Común en comedia británica y americana, confuso para no nativos",
+        "commonMistake": "Perderse el chiste completamente debido a la entrega seria"
+      },
+      "selfDeprecating": {
+        "term": "Self-deprecating humor (Humor autodespreciativo)",
+        "category": "humor",
+        "meaning": "Burlarse de uno mismo",
+        "example": "Los británicos a menudo usan humor autodespreciativo: 'Soy terrible en esto'",
+        "culturalContext": "Muestra humildad en cultura británica, puede parecer débil en otras",
+        "commonMistake": "Tomar la autocrítica literalmente en lugar de como humor"
+      },
+      "puns": {
+        "term": "Puns (Juegos de palabras)",
+        "category": "humor",
+        "meaning": "Juego de palabras usando múltiples significados o sonidos similares",
+        "example": "Solía ser banquero, pero perdí el interés (interés = atención/ganancia bancaria)",
+        "culturalContext": "Altamente específico del idioma, a menudo imposible de traducir",
+        "commonMistake": "Perderse el doble significado si el vocabulario es limitado"
+      },
+      "roasting": {
+        "term": "Roasting (Vacilar/Burlarse amigablemente)",
+        "category": "humor",
+        "meaning": "Insultos amigables y bromas entre amigos",
+        "example": "Los amigos lo vacilaron sobre su corte de pelo en la fiesta",
+        "culturalContext": "Signo de cercanía en cultura inglesa, puede parecer malo para foráneos",
+        "commonMistake": "Ofenderse cuando es de manera juguetona"
+      },
+      "dryHumor": {
+        "term": "Dry humor (Humor seco)",
+        "category": "humor",
+        "meaning": "Comedia sutil y sobria sin chistes obvios",
+        "example": "Su humor seco: 'Bueno, eso salió bien' después de un desastre",
+        "culturalContext": "Particularmente británico, requiere conocimiento cultural para detectar",
+        "commonMistake": "No reconocer la ironía en la subestimación"
+      },
+      "mrMrs": {
+        "term": "Mr./Mrs./Ms./Miss (Sr./Sra./Srta.)",
+        "category": "formality",
+        "meaning": "Títulos usados antes de apellidos",
+        "example": "Mr. Smith (hombre casado o soltero), Mrs. Smith (mujer casada), Ms. Smith (cualquier mujer), Miss Smith (mujer joven/soltera)",
+        "culturalContext": "Niveles de formalidad cambiando; Ms. ahora preferido para evitar estado civil",
+        "commonMistake": "Usar Miss para todas las mujeres o no conocer la opción Ms."
+      },
+      "firstName": {
+        "term": "First name usage (Uso del nombre de pila)",
+        "category": "formality",
+        "meaning": "Cuándo es apropiado usar el nombre de pila de alguien",
+        "example": "Los americanos a menudo dicen 'Llámame John' inmediatamente, mientras los alemanes prefieren 'Herr Schmidt'",
+        "culturalContext": "Muy informal en EE.UU./Australia, toma años en Alemania/Japón",
+        "commonMistake": "Ser demasiado formal o demasiado casual para la cultura"
+      },
+      "youFormal": {
+        "term": "Formal 'you' ('Tú' formal)",
+        "category": "formality",
+        "meaning": "Idiomas con formas formales vs informales de 'tú'",
+        "example": "Español 'tú' vs 'usted', Francés 'tu' vs 'vous', Alemán 'du' vs 'Sie'",
+        "culturalContext": "El inglés perdió esta distinción, dificultando que los aprendices sepan cuándo otros la usan",
+        "commonMistake": "Hablantes de inglés no reconocen la importancia en otros idiomas"
+      },
+      "emailFormality": {
+        "term": "Email formality (Formalidad en emails)",
+        "category": "formality",
+        "meaning": "Nivel apropiado de formalidad en comunicación por email",
+        "example": "'Hey' vs 'Estimado/a señor/a', 'Gracias' vs 'Atentamente'",
+        "culturalContext": "Varía por industria, país y relación",
+        "commonMistake": "Demasiado casual en contextos empresariales formales o demasiado rígido con colegas"
+      },
+      "sorryUsage": {
+        "term": "'Sorry' overuse (Uso excesivo de 'sorry')",
+        "category": "formality",
+        "meaning": "Diferencias culturales al disculparse",
+        "example": "Los británicos dicen 'sorry' incluso cuando son golpeados, los americanos lo usan menos",
+        "culturalContext": "Marcador de cortesía en Reino Unido, admisión de culpa en EE.UU.",
+        "commonMistake": "Disculparse demasiado o no disculparse lo suficiente para la cultura"
+      }
+    }
+  },
+  "exercises": {
+    "title": "Ejercicios Interactivos",
+    "subtitle": "Practica tus Habilidades de Comunicación Cultural",
+    "description": "Pon a prueba tu comprensión con escenarios del mundo real",
+    "types": {
+      "matching": "Juego de Emparejamiento",
+      "scenarios": "Escenarios Culturales",
+      "translation": "Desafío de Traducción",
+      "context": "Quiz de Contexto"
+    },
+    "start": "Comenzar Ejercicio",
+    "viewAll": "Ver Todos los Ejercicios"
+  },
+  "footer": {
+    "tagline": "Plataforma de Aprendizaje de Comunicación Cultural",
+    "subscribe": "Suscríbete para recibir nuestro boletín",
+    "subscribePlaceholder": "Tu correo electrónico",
+    "subscribeBtn": "Suscribirse",
+    "careers": "Carreras",
+    "privacy": "Privacidad",
+    "terms": "Términos y Condiciones",
+    "copyright": "© 2026 Plataforma de Aprendizaje de Inglés"
+  }
+}
